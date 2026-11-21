@@ -16,7 +16,7 @@ The model has various actions:
 
 These typically correspond to buttons and other affordances in the appliance's user interface or internal events.
 
-[These 2024 IEEE FIE presentation slides](https://docs.google.com/presentation/d/1JiV463yvAvAq0gPybtmtVe4dumtHiEEf_r6eV1Mo4KE/edit?slide=id.g30ad3e90926_0_44#slide=id.g30ad3e90926_0_44) include a step-by-step illustration of this example.
+The [2024 IEEE FIE presentation slides](https://docs.google.com/presentation/d/1JiV463yvAvAq0gPybtmtVe4dumtHiEEf_r6eV1Mo4KE/edit?slide=id.g30ad3e90926_0_44#slide=id.g30ad3e90926_0_44) include a step-by-step illustration of this example.
 
 ## Typing
 

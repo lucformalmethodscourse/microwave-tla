@@ -16,6 +16,8 @@ The model has various actions:
 
 These typically correspond to buttons and other affordances in the appliance's user interface or internal events.
 
+[These 2024 IEEE FIE presentation slides](https://docs.google.com/presentation/d/1JiV463yvAvAq0gPybtmtVe4dumtHiEEf_r6eV1Mo4KE/edit?slide=id.g30ad3e90926_0_44#slide=id.g30ad3e90926_0_44) include a step-by-step illustration of this example.
+
 ## Typing
 
 TLA+ does not support static typing, but we can define a (dynamic) invariant `TypeOK` that constrains which variable can take on which values.
@@ -87,5 +89,4 @@ We have included this example in various formal methods education papers and pre
 - [2025 TLA+ Community Event at ETAPS](https://conf.tlapl.us/2025-etaps/)
 - [2024 IEEE Computer magazine](https://ieeexplore.ieee.org/document/10754605)
 - [2024 IEEE Frontiers in Education conference (WIP)](https://ieeexplore.ieee.org/document/10893422)
-- [2024 IEEE FIE Presentation Slides](https://docs.google.com/presentation/d/1JiV463yvAvAq0gPybtmtVe4dumtHiEEf_r6eV1Mo4KE/edit?slide=id.g30ad3e90926_0_44#slide=id.g30ad3e90926_0_44)
 - [2024 Colab Notebook](https://figshare.com/articles/software/TLA_Model_Checking_in_Colab_Microwave_Oven_WIP_/27122916)

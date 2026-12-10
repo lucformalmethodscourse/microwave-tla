@@ -32,6 +32,7 @@ help:
 	  'make syntax       Parse and semantically check all modules' \
 	  'make translate    Translate PlusCal into .build/' \
 	  'make check        Run TLC (MODEL=$(firstword $(MODELS)) by default)' \
+	  'make check CONFIG=Microwave_3_Safe.cfg  Run TLC with the specified configuration' \
 	  'make check-all    Run all listed TLC configurations, even if one fails' \
 	  'make pdf          Typeset MODEL into .build/pdf/' \
 	  'make pdf-all      Typeset all modules into .build/pdf/' \

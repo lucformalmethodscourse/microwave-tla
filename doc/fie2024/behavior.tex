@@ -1,0 +1,22 @@
+\documentclass[crop]{standalone}
+
+\usepackage{tlatex}
+
+\begin{document}
+\noindent\begin{minipage}{10cm}
+\tlatex
+\@x{}\moduleLeftDash\@xx{ {\MODULE} Microwave\@s{4.1}}\moduleRightDash\@xx{}%
+\@pvspace{8.0pt}%
+\@x{ Spec\@s{1.46} \.{\defeq} Init \.{\land} {\Box} [ Next ]_{ vars}}%
+\@pvspace{8.0pt}%
+\@x{ Next \.{\defeq}}%
+\@x{\@s{16.4} \.{\lor} IncTime}%
+\@x{\@s{16.4} \.{\lor} Start}%
+\@x{\@s{16.4} \.{\lor} Cancel}%
+\@x{\@s{16.4} \.{\lor} OpenDoor}%
+\@x{\@s{16.4} \.{\lor} CloseDoor}%
+\@x{\@s{16.4} \.{\lor} Tick}%
+\@pvspace{8.0pt}%
+\@x{}\bottombar\@xx{}%
+\end{minipage}
+\end{document}

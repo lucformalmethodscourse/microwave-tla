@@ -82,6 +82,23 @@ In the same environment, you can also run TLC on the command line as follows:
 java -jar ~/.vscode/extensions/tlaplus.vscode-ide-*/tools/tla2tools.jar -config Microwave_2_PartiallySafe.cfg Microwave.tla
 ```
 
+## Companion repositories and scenario correspondence
+
+This TLA+ model is part of the three-repository microwave arc in the [LUC Formal Methods textbook](https://lucformalmethodscourse.github.io/):
+
+| Repository | Role |
+| --- | --- |
+| [microwave-java](https://github.com/lucformalmethodscourse/microwave-java) | Executable Java 25 controller (`UNSAFE`, `PARTIALLY_SAFE`, `SAFE`), unit/exhaustive/jqwik tests, valid8j contracts (`MW1`–`MW11`), JSON Lines traces, and PyContract replay |
+| [microwave-lean](https://github.com/lucformalmethodscourse/microwave-lean) | Timer-free Lean 4 inductive safety proof (`MW1`), useful-heating witness, and `PartiallySafe` refutation (`MW4`) |
+| `microwave-tla` *(this repository)* | State-machine safety (`DoorSafety`), partial repairs, stuttering, and liveness (`HeatLiveness` / `MW12`) under weak fairness for `Tick` |
+
+**Correspondence notes:**
+- `Microwave_1_Checked.cfg` (`UNSAFE`) corresponds to `scenarios/unsafe-start.txt` and `scenarios/unsafe-opening.txt` in `microwave-java`.
+- `Microwave_2_PartiallySafe.cfg` (`PARTIALLY_SAFE`) corresponds to `--partially-safe` in `microwave-java` and `PartiallySafe.lean` in `microwave-lean`.
+- `Microwave_3_Safe.cfg` (`SAFE`) corresponds to `--safe` in `microwave-java` and `Microwave.lean` in `microwave-lean`.
+- `Microwave_4_Stuttering.cfg` and `Microwave_5_Live.cfg` correspond to the timer-progress assumptions investigated with `scenarios/nonprogress.txt` and manual vs. `--auto` ticks in `microwave-java`.
+- Deliberate representation differences: `microwave-java` fixes the initial door state to closed and raises the timer limit from 60 to 99 seconds, and makes rejected requests explicit (`MW9`), whereas TLA+ models them via disabled actions.
+
 ## Related publications
 
 We have included this example in various formal methods education papers and presentations:
